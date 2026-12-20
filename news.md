@@ -1,5 +1,8 @@
-Hari ini, adalah hari iya,
-demikian hari ini, anjay wow, amajing wew
+Here is Sume Shit?
 
-26/10/2026
-14:36
+Idk What Happend Bro
+
+tapi gitu lah
+
+20/12/2026
+19:02
